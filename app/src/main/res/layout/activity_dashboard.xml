@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dash_titre" android:textSize="27sp" android:textStyle="bold" android:fontFamily="serif" android:textColor="@color/burgundy" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dash_sous_titre" android:textSize="14sp" android:textColor="@color/gray_text" />
+            </LinearLayout>
+            <ImageView android:id="@+id/btnCloche" android:layout_width="48dp" android:layout_height="48dp" android:padding="10dp" android:src="@drawable/ic_dash_cloche" android:contentDescription="@string/dash_notifications" />
+            <TextView android:id="@+id/btnAvatar" android:layout_width="46dp" android:layout_height="46dp" android:gravity="center" android:text="A" android:textSize="20sp" android:fontFamily="serif" android:textColor="@color/gold" android:background="@drawable/fond_avatar" android:contentDescription="@string/dash_profil" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginTop="16dp">
+            <LinearLayout
+                android:id="@+id/carteCaftans"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="0dp"
+                android:layout_marginEnd="8dp"
+                android:minHeight="170dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="@drawable/fond_carte">
+                <ImageView android:layout_width="62dp" android:layout_height="62dp" android:src="@drawable/ic_dash_caftan" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/carteCaftansNombre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:textSize="34sp" android:textStyle="bold" android:fontFamily="serif" android:textColor="@color/burgundy" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="@string/dash_caftans" android:textSize="15sp" android:textColor="@color/dark_text" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/carteClientes"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="0dp"
+                android:minHeight="170dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="@drawable/fond_carte">
+                <ImageView android:layout_width="62dp" android:layout_height="62dp" android:src="@drawable/ic_dash_clientes" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/carteClientesNombre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:textSize="34sp" android:textStyle="bold" android:fontFamily="serif" android:textColor="@color/burgundy" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="@string/dash_clientes" android:textSize="15sp" android:textColor="@color/dark_text" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:baselineAligned="false" android:layout_marginTop="16dp">
+            <LinearLayout
+                android:id="@+id/carteEnCours"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="0dp"
+                android:layout_marginEnd="8dp"
+                android:minHeight="170dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="@drawable/fond_carte">
+                <ImageView android:layout_width="62dp" android:layout_height="62dp" android:src="@drawable/ic_dash_calendrier" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/carteEnCoursNombre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:textSize="34sp" android:textStyle="bold" android:fontFamily="serif" android:textColor="@color/burgundy" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="@string/dash_en_cours" android:textSize="15sp" android:textColor="@color/dark_text" />
+            </LinearLayout>
+            <LinearLayout
+                android:id="@+id/carteAnnulations"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="0dp"
+                android:minHeight="170dp"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="12dp"
+                android:clickable="true"
+                android:focusable="true"
+                android:background="@drawable/fond_carte">
+                <ImageView android:layout_width="62dp" android:layout_height="62dp" android:src="@drawable/ic_dash_cloche" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/carteAnnulationsNombre" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="–" android:textSize="34sp" android:textStyle="bold" android:fontFamily="serif" android:textColor="@color/burgundy" />
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:gravity="center" android:text="@string/dash_annulations" android:textSize="15sp" android:textColor="@color/dark_text" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:text="@string/dash_statut" android:textSize="19sp" android:textStyle="bold" android:fontFamily="serif" android:textColor="@color/dark_text" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:orientation="vertical" android:padding="16dp" android:elevation="3dp" android:background="@drawable/fond_blanc">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <ImageView android:layout_width="28dp" android:layout_height="28dp" android:src="@drawable/ic_boite" android:importantForAccessibility="no" />
+                <TextView android:id="@+id/txtStatut" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:paddingStart="12dp" android:textColor="@color/dark_text" android:textSize="15sp" />
+            </LinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="12dp" android:layout_marginBottom="12dp" android:background="@color/soft_cream" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dash_operations" android:textColor="@color/dark_text" android:textSize="16sp" />
+            <TextView android:id="@+id/txtOperations" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="6dp" android:textColor="@color/gray_text" android:textSize="13sp" />
+            <TextView android:id="@+id/btnVoirCatalogue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:padding="10dp" android:background="@drawable/fond_puce" android:text="@string/dash_voir" android:textColor="@color/dark_text" />
+        </LinearLayout>
+        <Button android:id="@+id/btnAjouterCaftan" style="@style/Bouton" android:layout_width="wrap_content" android:layout_gravity="end" android:text="@string/dash_ajouter" />
+    </LinearLayout>
+</ScrollView>

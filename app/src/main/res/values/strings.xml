@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Caftan Élégance</string>
+
+    <string name="welcome_title">L\'élégance marocaine</string>
+
+    <string name="welcome_subtitle">Découvrez notre collection de caftans et trouvez la tenue parfaite pour vos occasions spéciales.</string>
+
+    <string name="discover_button">Découvrir nos caftans</string>
+
+    <string name="login_button">Se connecter</string>
+
+    <string name="welcome_footer">L\'art du caftan, l\'élégance à chaque instant.</string>
+
+    <string name="date_debut">Date de début</string>
+    <string name="date_fin">Date de fin</string>
+    <string name="indisponible">Indisponible</string>
+    <string name="register_button">Créer un compte</string>
+    <string name="admin_button">Espace administrateur</string>
+    <string name="reservations_button">Mes réservations</string>
+    <string name="t_retour">Retour</string>
+    <string name="t_menu">Menu</string>
+    <string name="t_aucune_connexion_internet">Aucune connexion Internet</string>
+    <string name="t_nom_complet">Nom complet</string>
+    <string name="t_adresse_e_mail">Adresse e-mail</string>
+    <string name="t_telephone">Téléphone</string>
+    <string name="t_mot_de_passe_8_caracteres_minimum">Mot de passe (8 caractères minimum)</string>
+    <string name="t_creer_mon_compte">Créer mon compte</string>
+    <string name="t_mot_de_passe">Mot de passe</string>
+    <string name="t_se_connecter">Se connecter</string>
+    <string name="t_creer_un_compte">Créer un compte</string>
+    <string name="t_adresse">Adresse</string>
+    <string name="t_enregistrer">Enregistrer</string>
+    <string name="t_couleur">Couleur</string>
+    <string name="t_prix_maximum_par_jour_dh">Prix maximum par jour (DH)</string>
+    <string name="t_disponible_pendant_cette_periode">Disponible pendant cette période</string>
+    <string name="t_effacer_les_filtres">Effacer les filtres</string>
+    <string name="t_rechercher_par_nom">Rechercher par nom</string>
+    <string name="t_filtres">Filtres</string>
+    <string name="t_aucun_caftan_trouve">Aucun caftan trouvé.</string>
+    <string name="t_photo_du_caftan">Photo du caftan</string>
+    <string name="t_reserver">Réserver</string>
+    <string name="t_partager">Partager</string>
+    <string name="t_continuer">Continuer</string>
+    <string name="t_retrait_en_boutique">Retrait en boutique</string>
+    <string name="t_livraison_a_domicile">Livraison à domicile</string>
+    <string name="t_adresse_de_livraison">Adresse de livraison</string>
+    <string name="t_payer_en_boutique_au_retrait">Payer en boutique au retrait</string>
+    <string name="t_paiement_electronique_simule">Paiement électronique (simulé)</string>
+    <string name="t_prototype_academique_aucune_donnee_ban">Prototype académique : aucune donnée bancaire n\'est demandée et aucun montant n\'est débité.</string>
+    <string name="t_confirmer_la_reservation">Confirmer la réservation</string>
+    <string name="t_caftans">Caftans</string>
+    <string name="t_categories">Catégories</string>
+    <string name="t_clientes">Clientes</string>
+    <string name="t_reservations">Réservations</string>
+    <string name="t_statistiques">Statistiques</string>
+    <string name="t_caftans_les_plus_loues">Caftans les plus loués</string>
+    <string name="t_prendre_une_photo">Prendre une photo</string>
+    <string name="t_choisir_dans_la_galerie">Choisir dans la galerie</string>
+    <string name="t_nom_du_caftan">Nom du caftan</string>
+    <string name="t_description">Description</string>
+    <string name="t_prix_par_jour_dh">Prix par jour (DH)</string>
+    <string name="t_disponible_a_la_location">Disponible à la location</string>
+    <string name="t_ajouter">Ajouter</string>
+    <string name="t_aucun_element">Aucun élément.</string>
+    <string name="dash_titre">Tableau de bord</string>
+    <string name="dash_sous_titre">Location de caftans de luxe</string>
+    <string name="dash_caftans">Caftans</string>
+    <string name="dash_clientes">Clientes</string>
+    <string name="dash_en_cours">Location(s)\nen cours</string>
+    <string name="dash_annulations">Annulation(s)\nà valider</string>
+    <string name="dash_statut">Statut &amp; Activités</string>
+    <string name="dash_operations">Dernières opérations</string>
+    <string name="dash_voir">Voir le catalogue</string>
+    <string name="dash_ajouter">+  Ajouter un caftan</string>
+    <string name="dash_notifications">Annulations à valider</string>
+    <string name="dash_profil">Mon profil</string>
+    <string name="nav_accueil">Tableau de bord</string>
+    <string name="nav_caftans">Caftans</string>
+    <string name="nav_clientes">Clientes</string>
+    <string name="nav_locations">Locations</string>
+    <string name="nav_parametres">Paramètres</string>
+    <string name="photos_aide">6 photos au maximum. La première est la photo principale. Touchez une miniature pour la modifier.</string>
+    <string name="supprimer_caftan">Supprimer ce caftan</string>
+</resources>
+

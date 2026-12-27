@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menuCatalogue" android:title="Catalogue" />
+    <item android:id="@+id/menuReservations" android:title="Mes réservations" />
+    <item android:id="@+id/menuProfil" android:title="Mon profil" />
+    <item android:id="@+id/menuAdmin" android:title="Administration" />
+    <item android:id="@+id/menuConnexion" android:title="Se connecter" />
+    <item android:id="@+id/menuDeconnexion" android:title="Se déconnecter" />
+    <item android:id="@+id/menuServeur" android:title="Adresse du serveur" />
+</menu>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><shape>
+    <solid android:color="#FBF5EA" />
+    <corners android:radius="14dp" />
+    <stroke android:width="1.5dp" android:color="#C49A55" />
+</shape></item>
+    <item android:drawable="@drawable/coin_hg" android:gravity="top|left" android:width="28dp" android:height="28dp" android:left="5dp" android:top="5dp" android:right="5dp" android:bottom="5dp" />
+    <item android:drawable="@drawable/coin_hd" android:gravity="top|right" android:width="28dp" android:height="28dp" android:left="5dp" android:top="5dp" android:right="5dp" android:bottom="5dp" />
+    <item android:drawable="@drawable/coin_bg" android:gravity="bottom|left" android:width="28dp" android:height="28dp" android:left="5dp" android:top="5dp" android:right="5dp" android:bottom="5dp" />
+    <item android:drawable="@drawable/coin_bd" android:gravity="bottom|right" android:width="28dp" android:height="28dp" android:left="5dp" android:top="5dp" android:right="5dp" android:bottom="5dp" />
+</layer-list>

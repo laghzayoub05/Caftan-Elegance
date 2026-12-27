@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="62dp" android:orientation="horizontal" android:background="@color/white" android:elevation="8dp">
+        <LinearLayout android:id="@+id/navAccueil" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_accueil" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="3dp" android:maxLines="1" android:text="@string/nav_accueil" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navCaftans" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_caftans" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="3dp" android:maxLines="1" android:text="@string/nav_caftans" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navClientes" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_clientes" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="3dp" android:maxLines="1" android:text="@string/nav_clientes" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navLocations" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_locations" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="3dp" android:maxLines="1" android:text="@string/nav_locations" android:textSize="10sp" />
+        </LinearLayout>
+        <LinearLayout android:id="@+id/navParametres" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_parametres" android:importantForAccessibility="no" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingTop="3dp" android:maxLines="1" android:text="@string/nav_parametres" android:textSize="10sp" />
+        </LinearLayout>
+    </LinearLayout>

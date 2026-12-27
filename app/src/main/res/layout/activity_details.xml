@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<ImageView android:layout_width="match_parent" android:layout_height="300dp" android:id="@+id/imgCaftan" android:scaleType="fitCenter" android:contentDescription="@string/t_photo_du_caftan" />
+<HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+<LinearLayout android:id="@+id/miniatures" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal" />
+</HorizontalScrollView>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtNom" style="@style/Titre" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtInfos" style="@style/Texte" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtPrix" style="@style/Prix" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtDescription" style="@style/Texte" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtPeriodes" style="@style/Texte" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnReserver" style="@style/Bouton" android:text="@string/t_reserver" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnPartager" style="@style/BoutonSecond" android:text="@string/t_partager" />
+</LinearLayout>
+</ScrollView>

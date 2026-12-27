@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtEmail" style="@style/Texte" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/edtNom" style="@style/Champ" android:hint="@string/t_nom_complet" android:inputType="textPersonName" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/edtTelephone" style="@style/Champ" android:hint="@string/t_telephone" android:inputType="phone" />
+<EditText android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/edtAdresse" style="@style/Champ" android:hint="@string/t_adresse" android:inputType="textPostalAddress" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnValider" style="@style/Bouton" android:text="@string/t_enregistrer" />
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtNom" style="@style/Titre" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnDebut" style="@style/BoutonSecond" android:text="@string/date_debut" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnFin" style="@style/BoutonSecond" android:text="@string/date_fin" />
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/txtResultat" style="@style/Prix" />
+<Button android:layout_width="match_parent" android:layout_height="wrap_content" android:id="@+id/btnContinuer" style="@style/Bouton" android:text="@string/t_continuer" />
+</LinearLayout>
+</ScrollView>

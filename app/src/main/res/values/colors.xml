@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Couleurs principales -->
+    <color name="burgundy">#702C3B</color>
+    <color name="dark_burgundy">#4A1928</color>
+    <color name="gold">#C49A55</color>
+    <color name="cream">#FFF9F1</color>
+    <color name="soft_cream">#F4EBDD</color>
+    <color name="dark_text">#33252A</color>
+    <color name="gray_text">#82777A</color>
+</resources>
